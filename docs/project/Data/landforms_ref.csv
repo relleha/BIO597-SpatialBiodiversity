@@ -1,0 +1,18 @@
+PHYSCLCD,LANDFORM,LANDFORM_TYPE
+11,dry tops,xeric
+12,dry slopes,xeric
+13,deep sands,xeric
+19,other xeric,xeric
+21,flatwoods,mesic
+22,rolling uplands,mesic
+23,moist slopes and coves,mesic
+24,narrow floodplains/bottomlands,mesic
+25,broad floodplains/bottomlands,mesic
+29,other mesic,mesic
+31,swamps/bogs,hydric
+32,small drains,hydric
+33,bays and wet pocosins,hydric
+34,beaver ponds,hydric
+35,cypress ponds,hydric
+36,forest or nonforest over permafrost,hydric
+39,other hydric,hydric
